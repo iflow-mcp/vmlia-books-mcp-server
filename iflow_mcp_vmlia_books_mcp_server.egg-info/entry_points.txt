@@ -1,0 +1,2 @@
+[console_scripts]
+iflow-mcp_vmlia-books-mcp-server = main:app
